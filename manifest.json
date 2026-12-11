@@ -1,0 +1,9 @@
+{
+  "name": "K‑Voyage",
+  "short_name": "K‑Voyage",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f5ff",
+  "theme_color": "#6c3483",
+  "icons": []
+}

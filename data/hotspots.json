@@ -1,0 +1,14 @@
+[
+  {
+    "id": "hongdae",
+    "name": "Hongdae",
+    "subway": "Hongik University Station, Exit 9",
+    "description": "Famous for K‑Pop cafés, street performances, and youth culture."
+  },
+  {
+    "id": "gwangjang",
+    "name": "Gwangjang Market",
+    "subway": "Jongno 5‑ga Station, Exit 8",
+    "description": "One of Korea’s oldest traditional markets, famous for street food."
+  }
+]
