@@ -1,8 +1,89 @@
-body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f8f5ff; }
-header { background-color: #6c3483; color: white; padding: 20px; text-align: center; }
-.container { padding: 20px; }
-.menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; }
-.menu-item { background: white; padding: 20px; border-radius: 12px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
-.menu-item h3 { color: #6c3483; }
-.survey { background: #fff; padding: 20px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
-button { background-color: #6c3483; color: white; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; margin-top:10px; }
+:root {
+  --ink: #271743;
+  --muted: #5d516e;
+  --plum: #65358a;
+  --paper: #f8f5ff;
+  --line: #ddd3eb;
+  --lime: #e0fca5;
+  font-family: system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--plum); text-underline-offset: 0.22em; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
+.hero {
+  padding: clamp(2.5rem, 8vw, 6rem) 0 2.5rem;
+  color: white;
+  background: radial-gradient(ellipse at top right, #77499b, transparent 62%), var(--ink);
+  border-bottom: 5px solid var(--lime);
+}
+
+.container, .hero-inner { width: min(72rem, calc(100% - 2rem)); margin-inline: auto; }
+.eyebrow, .menu-number, .guide-section h2 > span {
+  font-family: ui-monospace, monospace;
+  font-size: 0.82rem;
+  letter-spacing: 0.09em;
+}
+.hero .eyebrow { color: var(--lime); }
+.hero h1 { margin: 0; font: 500 clamp(3.1rem, 9vw, 7rem)/1 Georgia, serif; letter-spacing: -0.035em; }
+.subtitle { font-size: clamp(1rem, 2vw, 1.35rem); margin: 1rem 0 1.5rem; }
+.language-picker label { margin-inline-end: 0.6rem; }
+
+select, button {
+  max-width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 0.4rem;
+  padding: 0.55rem 0.75rem;
+  font: inherit;
+}
+select { background: white; color: var(--ink); }
+button { background: var(--plum); color: white; cursor: pointer; }
+button:focus-visible, select:focus-visible { outline-color: var(--plum); }
+.language-picker select:focus-visible { outline-color: var(--lime); }
+
+.container { padding: 2rem 0 3rem; }
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  gap: 0.65rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.menu-item {
+  display: grid;
+  align-content: start;
+  gap: 0.45rem;
+  height: 100%;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  background: white;
+  color: var(--ink);
+  text-decoration: none;
+}
+.menu-item:hover, .menu-item:focus-visible { background: #eee4fa; }
+.menu-item strong { font-size: 1.08rem; }
+.menu-item > span:last-child { color: var(--muted); font-size: 0.9rem; }
+.menu-number { color: var(--plum); }
+
+.guide-section { margin-block: 2.6rem; padding-block-start: 1.2rem; border-top: 1px solid var(--line); scroll-margin-top: 1rem; }
+.guide-section:target { border-top-color: var(--plum); }
+.guide-section h2 { display: flex; align-items: center; gap: 0.8rem; margin: 0 0 1rem; font-size: clamp(1.35rem, 3vw, 2rem); }
+.guide-section h2 > span { background: var(--lime); border-radius: 100%; display: grid; place-items: center; width: 2rem; height: 2rem; flex: none; }
+.guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 0.75rem; }
+.guide-card { display: flex; flex-direction: column; align-items: flex-start; padding: 1.15rem; border: 1px solid var(--line); border-radius: 0.6rem; background: white; overflow-wrap: anywhere; }
+.guide-card h3 { margin: 0; font-size: 1.1rem; }
+.guide-card p, .section-intro { color: var(--muted); line-height: 1.6; }
+.guide-card p { margin: 0.55rem 0 1rem; }
+.guide-card a { margin-top: auto; font-weight: 650; }
+.guide-card a:hover, .back-top:hover { color: var(--ink); }
+.survey { padding: 1.15rem; background: #eee4fa; border-radius: 0.6rem; }
+.survey h2 { margin: 0 0 0.5rem; font-size: 1.15rem; }
+.survey label { display: block; margin-bottom: 0.55rem; }
+.survey select, .survey button { margin-bottom: 0.25rem; }
+.back-top { display: inline-block; margin-top: 1.5rem; }

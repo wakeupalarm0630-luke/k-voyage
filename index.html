@@ -8,14 +8,126 @@
     <link rel="manifest" href="manifest.json">
 </head>
 <body>
-    <header>
-        <h1>🇰🇷 <span data‑i18n="title"></span></h1>
-        <p data‑i18n="subtitle"></p>
+    <header class="hero" id="top">
+        <div class="hero-inner">
+            <p class="eyebrow" lang="en">SEOUL · CITY GUIDE</p>
+            <h1>K‑Voyage</h1>
+            <p class="subtitle" data-i18n="subtitle">Your K‑Culture Travel Guide to Seoul</p>
+            <div class="language-picker" hidden>
+                <label for="language" data-i18n="language">Language</label>
+                <select id="language">
+                    <option value="en" lang="en">English</option>
+                    <option value="ko" lang="ko">한국어</option>
+                    <option value="ja" lang="ja">日本語</option>
+                    <option value="zh-cn" lang="zh-CN">简体中文</option>
+                    <option value="zh-tw" lang="zh-TW">繁體中文</option>
+                    <option value="id" lang="id">Bahasa Indonesia</option>
+                    <option value="th" lang="th">ไทย</option>
+                </select>
+            </div>
+        </div>
     </header>
-    <div class="container">
-        <div class="survey">
-            <h3>Quick Survey 📝</h3>
-            <p>What is your biggest reason for wanting to visit Korea?</p>
+    <main class="container">
+        <nav aria-labelledby="guide-menu">
+            <h2 id="guide-menu" class="eyebrow" data-i18n="guide_menu">Explore the guide</h2>
+            <ul class="menu">
+                <li><a class="menu-item" href="#hotspots"><span class="menu-number" aria-hidden="true">01 / ↘</span><strong data-i18n="menu_hotspots">Hotspots</strong><span data-i18n="nav_hotspots">Hongdae, markets &amp; palaces</span></a></li>
+                <li><a class="menu-item" href="#airport"><span class="menu-number" aria-hidden="true">02 / ↘</span><strong data-i18n="menu_airport">Airport Guide</strong><span data-i18n="nav_airport">From Incheon to Seoul</span></a></li>
+                <li><a class="menu-item" href="#transport"><span class="menu-number" aria-hidden="true">03 / ↘</span><strong data-i18n="menu_transport">Transport</strong><span data-i18n="nav_transport">Subway &amp; T-money</span></a></li>
+                <li><a class="menu-item" href="#food"><span class="menu-number" aria-hidden="true">04 / ↘</span><strong data-i18n="menu_food">Food</strong><span data-i18n="nav_food">Market bites &amp; street food</span></a></li>
+                <li><a class="menu-item" href="#itinerary"><span class="menu-number" aria-hidden="true">05 / ↘</span><strong data-i18n="menu_itinerary">Itinerary</strong><span data-i18n="nav_itinerary">Two days in Seoul</span></a></li>
+            </ul>
+        </nav>
+
+        <section id="hotspots" class="guide-section" aria-labelledby="hotspots-title" tabindex="-1">
+            <h2 id="hotspots-title"><span aria-hidden="true">01</span><strong data-i18n="menu_hotspots">Hotspots</strong></h2>
+            <div class="guide-grid">
+                <article class="guide-card">
+                    <h3 data-i18n="hongdae">Hongdae busking street</h3>
+                    <p data-i18n="hongdae_body">Start at Hongik University Station, Exit 8, for the R2 busking street and nearby cafés.</p>
+                    <a href="https://english.visitseoul.net/area/HONGDAE-R2/ENPjggl5r" data-i18n="hongdae_link">Hongdae directions</a>
+                </article>
+                <article class="guide-card">
+                    <h3 data-i18n="gwangjang">Gwangjang Market</h3>
+                    <p data-i18n="gwangjang_body">Head to Jongno 5-ga Station for the market’s food alleys and traditional stalls.</p>
+                    <a href="https://english.visitseoul.net/Tourist-Attractions-list1/Gwangjang-Market/ENP000286" data-i18n="gwangjang_link">Market location and hours</a>
+                </article>
+                <article class="guide-card">
+                    <h3 data-i18n="palace">Gyeongbokgung Palace</h3>
+                    <p data-i18n="palace_body">Explore the palace courtyards near Gwanghwamun. Check seasonal hours and closing days before you go.</p>
+                    <a href="https://royal.khs.go.kr/ENG/contents/E702000000.do" data-i18n="palace_link">Palace admission and hours</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="airport" class="guide-section" aria-labelledby="airport-title" tabindex="-1">
+            <h2 id="airport-title"><span aria-hidden="true">02</span><strong data-i18n="menu_airport">Airport Guide</strong></h2>
+            <div class="guide-grid">
+                <article class="guide-card">
+                    <h3 data-i18n="railroad">Airport Railroad (AREX)</h3>
+                    <p data-i18n="railroad_body">Take the express train for a nonstop ride to Seoul Station. Choose the all-stop train for Hongik University Station or Gongdeok.</p>
+                    <a href="https://www.airport.kr/ap_en/1512/subview.do" data-i18n="railroad_link">Incheon Airport rail guide</a>
+                </article>
+                <article class="guide-card">
+                    <h3 data-i18n="airport_bus">Airport buses</h3>
+                    <p data-i18n="airport_bus_body">If you have luggage, look for a bus that stops near your hotel. Check the boarding point for your arrival terminal and the last departure.</p>
+                    <a href="https://www.airport.kr/ap_en/1504/subview.do" data-i18n="airport_bus_link">Incheon Airport bus routes</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="transport" class="guide-section" aria-labelledby="transport-title" tabindex="-1">
+            <h2 id="transport-title"><span aria-hidden="true">03</span><strong data-i18n="menu_transport">Transport</strong></h2>
+            <div class="guide-grid">
+                <article class="guide-card">
+                    <h3 data-i18n="subway">Seoul subway</h3>
+                    <p data-i18n="subway_body">Check the line number, direction, and exit before you travel. For a one-off ride, use a single-journey ticket.</p>
+                    <a href="https://english.visitseoul.net/getting-around-seoul/1184#seoul-subway" data-i18n="subway_link">Subway map and ticket guide</a>
+                </article>
+                <article class="guide-card">
+                    <h3 data-i18n="tmoney">T-money card</h3>
+                    <p data-i18n="tmoney_body">Buy a reloadable card at a convenience store. Tap when you board and when you get off, including on buses.</p>
+                    <a href="https://english.visitseoul.net/getting-around-seoul/1184#transport-card-guide" data-i18n="tmoney_link">Transport card guide</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="food" class="guide-section" aria-labelledby="food-title" tabindex="-1">
+            <h2 id="food-title"><span aria-hidden="true">04</span><strong data-i18n="menu_food">Food</strong></h2>
+            <div class="guide-grid">
+                <article class="guide-card">
+                    <h3 data-i18n="market_bites">What to eat at Gwangjang Market</h3>
+                    <p data-i18n="market_bites_body">Try bindaetteok (mung bean pancakes) and kkoma gimbap (bite-sized seaweed rice rolls).</p>
+                    <a href="https://english.visitseoul.net/Tourist-Attractions-list1/Gwangjang-Market/ENP000286" data-i18n="market_bites_link">Gwangjang Market food guide</a>
+                </article>
+                <article class="guide-card">
+                    <h3 data-i18n="myeongdong">Myeongdong street food</h3>
+                    <p data-i18n="myeongdong_body">Pair a shopping stroll with snacks from the stalls on the main street, such as skewers or tornado potatoes.</p>
+                    <a href="https://english.visitseoul.net/editorspicks/myeongdong-dasi-seoul-yeohaengyi-jungsimi-doeda/ENNlwcnrh" data-i18n="myeongdong_link">Myeongdong street food guide</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="itinerary" class="guide-section" aria-labelledby="itinerary-title" tabindex="-1">
+            <h2 id="itinerary-title"><span aria-hidden="true">05</span><strong data-i18n="menu_itinerary">Itinerary</strong></h2>
+            <p class="section-intro" data-i18n="itinerary_intro">Two days for a first visit: start in the historic center, then explore Hongdae and Yeonnam.</p>
+            <div class="guide-grid">
+                <article class="guide-card">
+                    <h3 data-i18n="day_one">Day 1 · Palace and market</h3>
+                    <p data-i18n="day_one_body">Morning: Gyeongbokgung → afternoon: Insadong and Cheonggyecheon → evening: dinner at Gwangjang Market.</p>
+                    <a href="https://english.visitseoul.net/attractions/Insa-dong/ENP000080" data-i18n="day_one_link">Insadong neighborhood guide</a>
+                </article>
+                <article class="guide-card">
+                    <h3 data-i18n="day_two">Day 2 · Yeonnam and Hongdae</h3>
+                    <p data-i18n="day_two_body">Morning: Gyeongui Line Forest Park → afternoon: Yeonnam cafés → evening: Hongdae shops and busking.</p>
+                    <a href="https://english.visitseoul.net/nature/Gyeongui-Line-Forest-Park/ENP037160" data-i18n="day_two_link">Gyeongui Line Forest Park guide</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="survey" aria-labelledby="survey-title" lang="en">
+            <h2 id="survey-title">Quick Survey 📝</h2>
+            <label for="reason">What is your biggest reason for wanting to visit Korea?</label>
             <select id="reason">
                 <option>K‑Pop</option>
                 <option>K‑Drama</option>
@@ -23,32 +135,10 @@
                 <option>Traditional Culture</option>
                 <option>Shopping</option>
             </select>
-            <br>
-            <button onclick="alert('Thank you for your feedback! 🙏')">Submit</button>
-        </div>
-        <div class="menu">
-            <div class="menu-item">
-                <h3>📍 <span data‑i18n="menu_hotspots"></span></h3>
-                <p>Hongdae, Gwangjang Market & more</p>
-            </div>
-            <div class="menu-item">
-                <h3>✈️ <span data‑i18n="menu_airport"></span></h3>
-                <p>From Incheon to Seoul</p>
-            </div>
-            <div class="menu-item">
-                <h3>🚇 <span data‑i18n="menu_transport"></span></h3>
-                <p>Seoul Subway Guide</p>
-            </div>
-            <div class="menu-item">
-                <h3>🍜 <span data‑i18n="menu_food"></span></h3>
-                <p>Idol & Drama Favorite Foods</p>
-            </div>
-            <div class="menu-item">
-                <h3>📅 <span data‑i18n="menu_itinerary"></span></h3>
-                <p>Download Ready‑Made Plans</p>
-            </div>
-        </div>
-    </div>
-    <script src="js/i18n.js"></script>
+            <button type="button" onclick="alert('Thank you for your feedback! 🙏')">Submit</button>
+        </section>
+        <a class="back-top" href="#top" data-i18n="back_top">Back to top ↑</a>
+    </main>
+    <script src="js/i18n.js" defer></script>
 </body>
 </html>
